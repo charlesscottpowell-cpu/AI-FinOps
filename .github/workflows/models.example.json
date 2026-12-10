@@ -1,0 +1,50 @@
+{
+  "_note": "Template for real providers. Replace provider_model with the exact model IDs you use and the prices with your negotiated USD rates per 1M tokens. Quality scores should come from your own benchmark (python -m aifinops demo writes benchmark.json).",
+  "models": [
+    {
+      "id": "premium-reasoning",
+      "provider": "anthropic",
+      "provider_model": "<anthropic-model-id>",
+      "tier": "frontier",
+      "input_per_mtok": 0.0,
+      "output_per_mtok": 0.0,
+      "cached_input_per_mtok": 0.0,
+      "p50_latency_ms": 2000,
+      "context_window": 200000,
+      "quality": {"classification": 0.95, "extraction": 0.95, "summarization": 0.95, "reasoning": 0.9, "code": 0.9},
+      "max_data_class": "CONFIDENTIAL",
+      "regions": ["us"],
+      "open_weights": false
+    },
+    {
+      "id": "general-purpose",
+      "provider": "openai",
+      "provider_model": "<openai-model-id>",
+      "tier": "balanced",
+      "input_per_mtok": 0.0,
+      "output_per_mtok": 0.0,
+      "cached_input_per_mtok": 0.0,
+      "p50_latency_ms": 1200,
+      "context_window": 128000,
+      "quality": {"classification": 0.95, "extraction": 0.9, "summarization": 0.9, "reasoning": 0.85, "code": 0.85},
+      "max_data_class": "INTERNAL",
+      "regions": ["us"],
+      "open_weights": false
+    },
+    {
+      "id": "bedrock-hosted",
+      "provider": "bedrock",
+      "provider_model": "<bedrock-model-id>",
+      "tier": "efficient",
+      "input_per_mtok": 0.0,
+      "output_per_mtok": 0.0,
+      "cached_input_per_mtok": 0.0,
+      "p50_latency_ms": 600,
+      "context_window": 128000,
+      "quality": {"classification": 0.92, "extraction": 0.88, "summarization": 0.85, "reasoning": 0.65, "code": 0.7},
+      "max_data_class": "CONFIDENTIAL",
+      "regions": ["us"],
+      "open_weights": false
+    }
+  ]
+}
