@@ -1,0 +1,140 @@
+[
+  {
+    "id": "OPP-001",
+    "kind": "agent_design",
+    "use_case": "code-review-agent",
+    "description": "Use sliding-summary memory + step guard in code-review-agent (6.9 calls/task, context re-sent each step)",
+    "target_model": null,
+    "risk": "medium",
+    "baseline_cost_per_task": 1.1555604,
+    "candidate_cost_per_task": 0.852164775,
+    "baseline_success": 0.995,
+    "candidate_success": 0.995,
+    "monthly_tasks": 2543.0,
+    "monthly_savings_usd": 771.5350743749999,
+    "status": "kept",
+    "notes": [
+      "outside auto-approval boundary",
+      "approved by approver"
+    ],
+    "changes": {
+      "step_growth_tokens": 630
+    },
+    "quality_delta": 0.0
+  },
+  {
+    "id": "OPP-002",
+    "kind": "routing",
+    "use_case": "contract-extraction",
+    "description": "Route contract-extraction from frontier-xl to open-70b",
+    "target_model": "open-70b",
+    "risk": "medium",
+    "baseline_cost_per_task": 0.3072930375,
+    "candidate_cost_per_task": 0.011845891499999999,
+    "baseline_success": 0.9575,
+    "candidate_success": 0.915,
+    "monthly_tasks": 4353.0,
+    "monthly_savings_usd": 1286.081426538,
+    "status": "rejected",
+    "notes": [
+      "quality drop 0.042 exceeds tolerance 0.020",
+      "outside auto-approval boundary"
+    ],
+    "changes": {
+      "model_id": "open-70b"
+    },
+    "quality_delta": -0.04249999999999998
+  },
+  {
+    "id": "OPP-003",
+    "kind": "context",
+    "use_case": "contract-extraction",
+    "description": "Pack retrieval context for contract-extraction to ~45% of tokens (dedupe, rerank, budget)",
+    "target_model": null,
+    "risk": "medium",
+    "baseline_cost_per_task": 0.30697995,
+    "candidate_cost_per_task": 0.1581320625,
+    "baseline_success": 0.9725,
+    "candidate_success": 0.9875,
+    "monthly_tasks": 4353.0,
+    "monthly_savings_usd": 647.9348542875,
+    "status": "kept",
+    "notes": [
+      "outside auto-approval boundary",
+      "approved by approver"
+    ],
+    "changes": {
+      "input_tokens": 6300,
+      "context_quality": 0.85
+    },
+    "quality_delta": 0.015000000000000013
+  },
+  {
+    "id": "OPP-004",
+    "kind": "caching",
+    "use_case": "kb-assistant",
+    "description": "Enable prompt caching for 3,000-token static prefix in kb-assistant",
+    "target_model": null,
+    "risk": "low",
+    "baseline_cost_per_task": 0.022940265,
+    "candidate_cost_per_task": 0.014192264999999999,
+    "baseline_success": 0.99,
+    "candidate_success": 0.99,
+    "monthly_tasks": 34854.0,
+    "monthly_savings_usd": 304.9027920000001,
+    "status": "kept",
+    "notes": [
+      "auto-approved within boundary"
+    ],
+    "changes": {
+      "cache_enabled": true
+    },
+    "quality_delta": 0.0
+  },
+  {
+    "id": "OPP-005",
+    "kind": "output_cap",
+    "use_case": "sales-email-drafts",
+    "description": "Cap sales-email-drafts output at p90 (1501 tokens) and tighten length instructions",
+    "target_model": null,
+    "risk": "low",
+    "baseline_cost_per_task": 0.0172600725,
+    "candidate_cost_per_task": 0.0164133225,
+    "baseline_success": 1.0,
+    "candidate_success": 1.0,
+    "monthly_tasks": 17298.0,
+    "monthly_savings_usd": 14.647081500000004,
+    "status": "kept",
+    "notes": [
+      "auto-approved within boundary"
+    ],
+    "changes": {
+      "max_output_tokens": 1501
+    },
+    "quality_delta": 0.0
+  },
+  {
+    "id": "OPP-006",
+    "kind": "routing",
+    "use_case": "support-triage",
+    "description": "Route support-triage from frontier-l to efficient-s",
+    "target_model": "efficient-s",
+    "risk": "medium",
+    "baseline_cost_per_task": 0.0034645874999999996,
+    "candidate_cost_per_task": 0.000290861875,
+    "baseline_success": 1.0,
+    "candidate_success": 1.0,
+    "monthly_tasks": 58156.0,
+    "monthly_savings_usd": 184.5711874475,
+    "status": "rolled_back",
+    "notes": [
+      "outside auto-approval boundary",
+      "approved by approver",
+      "rolled back: success 0.900 < floor 0.980"
+    ],
+    "changes": {
+      "model_id": "efficient-s"
+    },
+    "quality_delta": 0.0
+  }
+]
