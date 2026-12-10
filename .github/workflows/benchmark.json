@@ -1,0 +1,94 @@
+[
+  {
+    "model_id": "frontier-xl",
+    "tasks": 300,
+    "first_pass_success": 0.8733333333333333,
+    "ai_success": 0.9933333333333333,
+    "human_intervention_rate": 0.006666666666666667,
+    "avg_retries": 0.12666666666666668,
+    "avg_input_tokens": 483.9881656804734,
+    "avg_output_tokens": 267.6094674556213,
+    "p50_latency_ms": 2379.1821000238883,
+    "p95_latency_ms": 4352.858927134754,
+    "ai_spend_usd": 9.23772,
+    "cost_per_successful_task": 0.03099906040268456,
+    "cost_per_completed_task": 0.04745906666666667,
+    "by_category": {
+      "classification": 1.0,
+      "extraction": 1.0,
+      "summarization": 1.0,
+      "reasoning": 0.9666666666666667,
+      "code": 1.0
+    },
+    "pareto": true
+  },
+  {
+    "model_id": "frontier-l",
+    "tasks": 300,
+    "first_pass_success": 0.8433333333333334,
+    "ai_success": 0.9666666666666667,
+    "human_intervention_rate": 0.03333333333333333,
+    "avg_retries": 0.15666666666666668,
+    "avg_input_tokens": 487.98270893371756,
+    "avg_output_tokens": 275.3746397694525,
+    "p50_latency_ms": 1398.7909854457296,
+    "p95_latency_ms": 2469.154635288664,
+    "ai_spend_usd": 1.9413150000000012,
+    "cost_per_successful_task": 0.006694189655172418,
+    "cost_per_completed_task": 0.08980438333333335,
+    "by_category": {
+      "classification": 1.0,
+      "extraction": 0.9833333333333333,
+      "summarization": 1.0,
+      "reasoning": 0.9333333333333333,
+      "code": 0.9166666666666666
+    },
+    "pareto": false
+  },
+  {
+    "model_id": "efficient-s",
+    "tasks": 300,
+    "first_pass_success": 0.6066666666666667,
+    "ai_success": 0.7833333333333333,
+    "human_intervention_rate": 0.21666666666666667,
+    "avg_retries": 0.3933333333333333,
+    "avg_input_tokens": 487.2894736842105,
+    "avg_output_tokens": 246.01196172248802,
+    "p50_latency_ms": 454.8797341516067,
+    "p95_latency_ms": 827.5620961065678,
+    "ai_spend_usd": 0.17946300000000015,
+    "cost_per_successful_task": 0.0007636723404255326,
+    "cost_per_completed_task": 0.5422648766666667,
+    "by_category": {
+      "classification": 1.0,
+      "extraction": 0.9666666666666667,
+      "summarization": 0.9666666666666667,
+      "reasoning": 0.35,
+      "code": 0.6333333333333333
+    },
+    "pareto": false
+  },
+  {
+    "model_id": "open-70b",
+    "tasks": 300,
+    "first_pass_success": 0.6733333333333333,
+    "ai_success": 0.8733333333333333,
+    "human_intervention_rate": 0.12666666666666668,
+    "avg_retries": 0.32666666666666666,
+    "avg_input_tokens": 480.3140703517588,
+    "avg_output_tokens": 240.98492462311557,
+    "p50_latency_ms": 928.5829663337736,
+    "p95_latency_ms": 1643.5933252367001,
+    "ai_spend_usd": 0.19142859999999828,
+    "cost_per_successful_task": 0.0007306435114503751,
+    "cost_per_completed_task": 0.31730476199999996,
+    "by_category": {
+      "classification": 0.9833333333333333,
+      "extraction": 0.9833333333333333,
+      "summarization": 0.9166666666666666,
+      "reasoning": 0.6166666666666667,
+      "code": 0.8666666666666667
+    },
+    "pareto": false
+  }
+]
